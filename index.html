@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Untuk Kamu</title>
+
+<style>
+body{
+    background:black;
+    color:white;
+    font-family: Georgia, serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.card{
+    border:1px solid white;
+    padding:40px;
+    max-width:500px;
+    text-align:center;
+}
+
+h1{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+p{
+    line-height:1.6;
+}
+
+button{
+    margin-top:25px;
+    background:white;
+    color:black;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Untuk Kamu</h1>
+
+<p>
+Aku tidak tahu apakah kamu akan membaca ini atau tidak.  
+Tapi kalau kamu sampai di halaman ini, berarti ada sesuatu  
+yang ingin aku sampaikan.
+</p>
+
+<p>
+Terima kasih sudah hadir di hidupku,  
+meskipun mungkin hanya sebentar.
+</p>
+
+<button onclick="showMessage()">Buka Pesan</button>
+
+<p id="hiddenMessage" style="display:none; margin-top:20px;">
+Kamu selalu punya tempat spesial di hatiku.
+</p>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("hiddenMessage").style.display="block";
+}
+</script>
+
+</body>
+</html>
